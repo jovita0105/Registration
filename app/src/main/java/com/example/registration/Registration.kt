@@ -86,5 +86,5 @@ fun RegistrationScreen(
 @Preview(showBackground = true)
 @Composable
 fun RegistrationPreview() {
-    RegistrationScreen(nim = "123456789", nama = "Jovita Dhea")
+    RegistrationScreen(nim = "235150401111015", nama = "Jovita Dhea")
 }
